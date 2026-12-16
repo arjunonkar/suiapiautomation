@@ -1,4 +1,4 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"passed","Tue Dec 15 22:45:06 UTC 2026","Tue Dec 15 22:45:33 UTC 2026","26422","","UI Automation - AutomationExercise Website","","Verify user can add multiple products to cart","","Verify user can add multiple products to cart",""
-"passed","Tue Dec 15 22:45:06 UTC 2026","Tue Dec 15 22:45:30 UTC 2026","23558","","UI Automation - AutomationExercise Website","","Verify user can search products successfully","","Verify user can search products successfully",""
-"passed","Tue Dec 15 22:45:06 UTC 2026","Tue Dec 15 22:45:22 UTC 2026","16008","","API Testing","","Get all products API","","Get all products API",""
+"passed","Wed Dec 16 14:00:29 UTC 2026","Wed Dec 16 14:00:41 UTC 2026","12296","","UI Automation - AutomationExercise Website","","Verify user can search products successfully","","Verify user can search products successfully",""
+"passed","Wed Dec 16 14:00:29 UTC 2026","Wed Dec 16 14:00:46 UTC 2026","16543","","UI Automation - AutomationExercise Website","","Verify user can add multiple products to cart","","Verify user can add multiple products to cart",""
+"passed","Wed Dec 16 14:00:29 UTC 2026","Wed Dec 16 14:00:34 UTC 2026","5206","","API Testing","","Get all products API","","Get all products API",""
